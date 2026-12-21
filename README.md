@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" alt="Sourav Gupta — Building AI that helps people decide" width="100%"/>
+  <img src="assets/banner-orange.svg" alt="Sourav Gupta — Building AI that helps people decide" width="100%"/>
 </p>
 
 <p align="center">
