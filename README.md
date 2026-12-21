@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Sourav Gupta — Building AI that helps people decide" width="100%"/>
+  <img src="assets/banner.svg?v=2" alt="Sourav Gupta — Building AI that helps people decide" width="100%"/>
 </p>
 
 <p align="center">
@@ -80,18 +80,12 @@ More builds: [Enterprise Knowledge Assistant](https://github.com/souravgupta166/
   <img src="https://streak-stats.demolab.com/?user=souravgupta166&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souravgupta166&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/souravgupta166/souravgupta166/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
 </p>
 
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=souravgupta166&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies"/>
-</p>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
